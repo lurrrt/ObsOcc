@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+data/occscannet/gathered_data
+data/occscannet/posed_images
+data/scene_occ/global_occ_package
+data/scene_occ/streme_occ_new_package
+work_dirs/
