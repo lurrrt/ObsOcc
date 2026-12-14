@@ -2,7 +2,7 @@
 
 <p align="center">Yanheng Wen, Jing Yang, Yuehai Chen, Yuewen Liu, Badong Chen, Shaoyi Du</p>
 <p align="center">Xi'an Jiaotong University</p>
-<p align="center"><img src="https://img.shields.io/badge/AAAI-2027-red" alt="AAAI 2027" align="absmiddle">&nbsp; | &nbsp;<a href="https://lurrrt.github.io/obsocc/">Project Page</a></p>
+<p align="center"><img src="https://img.shields.io/badge/AAAI-2027-red" alt="AAAI 2027" align="absmiddle">&nbsp; | &nbsp;<a href="https://arxiv.org/abs/2612.18211">Paper</a>&nbsp; | &nbsp;<a href="https://lurrrt.github.io/obsocc/">Project Page</a></p>
 
 <p align="center"><img src="assets/streaming.gif" alt="ObsOcc streaming mapping" width="100%"></p>
 
@@ -33,3 +33,13 @@ See [Getting Started](docs/getting_started.md) for installation, data preparatio
 
 This implementation builds on [GPOcc](https://github.com/JuIvyy/GPOcc), [VGGT](https://github.com/facebookresearch/vggt), [GaussianFormer](https://github.com/huang-yh/GaussianFormer), [OccScanNet](https://github.com/hongxiaoy/ISO), and [EmbodiedOcc](https://github.com/YkiWu/EmbodiedOcc).
 
+## Citation
+
+```bibtex
+@article{wen2026obsocc,
+  title={ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes},
+  author={Yanheng Wen and Jing Yang and Yuehai Chen and Yuewen Liu and Badong Chen and Shaoyi Du},
+  journal={arXiv preprint arXiv:2612.18211},
+  year={2026}
+}
+```
